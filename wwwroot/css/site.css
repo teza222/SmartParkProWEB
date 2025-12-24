@@ -1,0 +1,277 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+/*body {
+    background-image: url('../Images/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}*/
+
+.scale-box {
+    width: fit-content;
+   
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+    animation: scalePulse 0.9s ease-in-out infinite;
+   
+    text-align: center;
+    transform-origin: center;
+}
+
+/* Scale animation */
+@keyframes scalePulse {
+    0%, 100% {
+        transform: scale(0.98);
+    }
+
+    50% {
+        transform: scale(1);
+    }
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #f5f5f5;
+    color: black;
+    margin-top: 10px;
+    padding-left: 20px;
+    padding-top: 20px;
+    height: 100vh;
+}
+
+    .sidebar ul {
+        list-style: none;
+        padding: 0;
+    }
+
+        .sidebar ul li {
+            margin-bottom: 10px;
+        }
+
+            .sidebar ul li a {
+                color: black;
+                text-decoration: none;
+                font-size: 18px;
+            }
+
+
+.card {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.top-up-btn {
+    display: block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #28a745;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+
+
+ul li {
+    padding: 5px 0;
+}
+
+.main-content {
+    flex: 1;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    
+}
+
+    .card {
+        background: #f4f4f4;
+        padding: 15px;
+        border-radius: 10px;
+        width: 300px;
+    }
+
+    .top-up-btn {
+        display: block;
+        margin-top: 10px;
+        padding: 8px 15px;
+        background: #28a745;
+        color: white;
+        text-align: center;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+/* Style for Logout Button */
+.logout-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background-color: red;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.logout-btn:hover {
+    background-color: darkred;
+
+}
+
+.logoImg {
+    width: 100px;
+    height: 100px;
+    margin-left: 50px;
+}
+
+.noCarAvailable {
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+   
+}
+
+.parkingHistory h4 {
+    margin-top: 40px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}}
+/* Centering and spacing */
+/*.video-container {
+    text-align: center;
+    margin: 20px 0;
+}
+*/
+/* Video banner container to center and control width */
+/*.video-banner-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}*/
+/* Video banner styling */
+/*.video-banner {
+    width: 100%;*/ /* Makes it responsive */
+/*max-height: 90px;*/ /* Adjust the height to make it not too big */
+/*object-fit: cover;*/ /* Ensures the video fits nicely */
+/*border-bottom: 5px solid #007BFF;*/ /* Adds a blue border under the video */
+/*}*/
+.container {
+    /*    background-color : aliceblue;
+    opacity: 0.8;*/
+}
+/* Login Container */
+.login-container {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* Full viewport height */
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* Logo Image */
+.logoImg {
+   width: auto; 
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+    .logoImg img {
+        /* background-color: orangered;*/
+        margin-right: 40px;
+        width: 400px; /* Adjust logo size */
+        height: auto;
+        align-content: center;
+    }
+
+/* Login Box */
+.login-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+    .login-box h2 {
+        margin-bottom: 20px;
+    }
+
+    .login-box label {
+        display: block;
+        margin-bottom: 5px;
+        text-align: left;
+    }
+
+    .login-box input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+    }
+
+    .login-box button {
+        width: 100%;
+        padding: 10px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+        .login-box button:hover {
+            background: #0056b3;
+        }
+
+    .login-box a {
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .login-box a:hover {
+            text-decoration: underline;
+        }
